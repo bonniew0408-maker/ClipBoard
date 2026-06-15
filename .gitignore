@@ -1,0 +1,22 @@
+# Xcode
+build/
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Claude / Superpowers local state
+.claude/
+.superpowers/
+
+# Archives / Zip
+*.zip
